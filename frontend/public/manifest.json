@@ -1,0 +1,18 @@
+{
+  "name": "FINDENHUB — Eventos Corporativos",
+  "short_name": "FINDENHUB",
+  "description": "Briefing corporativo, matching transparente e comparação de propostas para eventos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
